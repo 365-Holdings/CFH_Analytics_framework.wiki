@@ -21,7 +21,18 @@
 * Ex
 
 ### Channel Mapping
-* Ex
+|Channel Grouping |Rules |
+|-----------------|------|
+|Paid Social     | source contains facebook and medium contains CPM |
+|Other Social | source contains facebook or tiktok or pinterest or twitter |
+|Paid Branded Search | source contains google or bing and campaign contains brand |
+|Paid Generic Search | source contains google or bing and campaign does not contain brand |
+|Organic Search | System Defined Channel matches Organic Search |
+|Affiliate | source contains avantlink or pepperjam or addshoppers or Medium contains affiliate or Landing Page URL contains ?AFID or ?AFFID |
+|Broadcast Email | Medium contains campaign-email |
+|Flow Email |medium contains flow-email |
+|SMS |source contains postscript or Medium contains SMS |
+|direct/none |System Defined Channel matches Direct |
 
 ### View Settings
 * Ex
