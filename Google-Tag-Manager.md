@@ -23,10 +23,12 @@ Custom HTML Tag 25|Custom Event 1001|N/A |-
 
 |Tag Names |Firing Triggers |Conversion ID |Conversion Label |Conversion Value |Enable Conversion Linking |Cookie Prefix |Other
 |--|-|-|-|-|-|-|-|
+|Google Ads Conversion Tracking Tag 28|Custom Event 1001|1011819768|IUyCCIjSmgIQ-Mm84gM|{{Data Layer Var - transactionTotal 1008}}|TRUE|_gcl|
+|Google Ads Remarketing Tag 15|Page View 1002|933633792|3m76COiVvwcQgL6YvQM|N/A|N/A|N/A
 
 * Universal Analytics Tags
 
-|Tag Names |FiringTriggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions |Other
+|Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions |Other
 |-|-|-|-|-|-|-|-|-|-|
 #### Triggers
 #### Events
