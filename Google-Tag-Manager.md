@@ -30,6 +30,7 @@ Custom HTML Tag 25|Custom Event 1001|N/A |-
 
 |Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions |Other
 |-|-|-|-|-|-|-|-|-|-|
+|Universal Analytics Tag 1|Page View|GA Settings 1004| Field Name: allowLinker; Value: true| Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE||Page View 1000|Page View 1003| shop.culturesforhealth.com, culturesforhealth.com, cfh-wp.testandgo.io |FALSE|TRUE|FALSE|FALSE
 #### Triggers
 #### Events
 
