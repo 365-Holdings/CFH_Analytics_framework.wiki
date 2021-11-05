@@ -31,7 +31,7 @@ Custom HTML Tag 25|Custom Event 1001|N/A |-
 |Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions | Other | - | - | - |
 |-|-|-|-|-|-|-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|-|-|Use Hash as delimiter|Decorate Forms|Use Debug Version|Enable Enhanced Link Attribution|
-|Universal Analytics Tag 1|Page View 1000|Page View|GA Settings 1004|Field Name: allowLinker;  Value: true|Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE|[x]|Page View 1003|
+|Universal Analytics Tag 1|Page View 1000|Page View|GA Settings 1004|Field Name: allowLinker;  Value: true|Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE|[x]|Page View 1003|shop.culturesforhealth.com, culturesforhealth.com, cfh-wp.testandgo.io|FALSE|TRUE|FALSE|FALSE
 |Universal Analytics 14|Page View 1001|Transaction|GA Settings 1004|N/A|N/A|TRUE|[x]|Page View 1003|
 |Universal Analytics Tag 29|Page View 1003|Page View|GA Settings 1009|N/A|N/A|FALSE|N/A|N/A|
 |Universal Analytics Tag 30|Page View 1004|Transaction|GA Settings 1009|N/A|N/A|FALSE|[x]|N/A|
