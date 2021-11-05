@@ -32,7 +32,7 @@ Custom HTML Tag 25|Custom Event 1001|N/A |-
 |-|-|-|-|-|-|-|-|-|-|
 |Universal Analytics Tag 1|Page View 1000|Page View|GA Settings 1004|Field Name: allowLinker;  Value: true|Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE|[x]|Page View 1003|
 |Other|
-|Auto Link Domains|Use Hash as delimiter|
+|Auto Link Domains|Use Hash as delimiter|Decorate Forms|Use Debug Version|Enable Enhanced Link Attribution|
 #### Triggers
 #### Events
 
