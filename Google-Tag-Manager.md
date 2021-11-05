@@ -28,8 +28,8 @@ Custom HTML Tag 25|Custom Event 1001|N/A |-
 
 * Universal Analytics Tags
 
-|Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions | TEST | TEST2 |
-|-|-|-|-|-|-|-|-|-|-|-|
+|Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions | TEST | TEST2 | TEST3 | TEST4 |
+|-|-|-|-|-|-|-|-|-|-|-|-|-|
 |Universal Analytics Tag 1|Page View 1000|Page View|GA Settings 1004|Field Name: allowLinker;  Value: true|Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE|[x]|Page View 1003|
 |Universal Analytics 14|Page View 1001|Transaction|GA Settings 1004|N/A|N/A|TRUE|[x]|Page View 1003|
 |Universal Analytics Tag 29|Page View 1003|Page View|GA Settings 1009|N/A|N/A|FALSE|N/A|N/A|
