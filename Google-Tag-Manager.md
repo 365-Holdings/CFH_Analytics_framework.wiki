@@ -35,6 +35,7 @@ Custom HTML Tag 25|Custom Event 1001|N/A |-
 |Auto Link Domains|Use Hash as delimiter|Decorate Forms|Use Debug Version|Enable Enhanced Link Attribution|
 |shop.culturesforhealth.com, culturesforhealth.com, cfh-wp.testandgo.io|FALSE|TRUE|FALSE|FALSE
 |Universal Analytics 14|Page View 1001|Transaction|GA Settings 1004|N/A|N/A|TRUE|[x]|Page View 1003|
+[Universal Analytics Tag 29|Page View 1003|Page View|GA Settings 1009|N/A|N/A|FALSE|N/A|N/A|
 #### Triggers
 #### Events
 
