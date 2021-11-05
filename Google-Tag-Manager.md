@@ -17,9 +17,9 @@ Custom HTML Tag 24|Page View 1000 |N/A|This tag also fires right before Custom H
 Custom HTML Tag 25|Custom Event 1001|N/A |-
 
 * Google Ads Conversion Tracking Tags
->Fire once per event
->Restricted Data Processing is False (not enabled)
->The currency code is USD
+>* Fire once per event
+>* Restricted Data Processing is False (not enabled)
+>* The currency code is USD
 
 |Tag Names |Firing Triggers |Conversion ID |Conversion Label |Conversion Value |Enable Conversion Linking |Cookie Prefix |Other
 |--|-|-|-|-|-|-|-|
