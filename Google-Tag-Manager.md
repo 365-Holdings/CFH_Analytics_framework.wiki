@@ -28,7 +28,7 @@ Custom HTML Tag 25|Custom Event 1001|N/A |-
 
 * Universal Analytics Tags
 
-|Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions |Other|
+|Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions |Other|TEST|
 |-|-|-|-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|-|-|Auto Link Domains|Use Hash as delimiter|Decorate Forms|Use Debug Version|Enable Enhanced Link Attribution|
 |Universal Analytics Tag 1|Page View 1000|Page View|GA Settings 1004|Field Name: allowLinker;  Value: true|Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE|[x]|Page View 1003|
