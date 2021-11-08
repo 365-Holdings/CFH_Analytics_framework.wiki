@@ -40,9 +40,16 @@ Custom HTML Tag 25|Custom Event 1001|- |-
 |Trigger Names |Track Type |This Trigger Fires On |References to this Trigger|
 |-|-|-|-|
 |Custom Event 1001 |Custom Event |<ul><li>_event matches RegEx (.*)</li><li>URL - URL 1005 contains (/checkout/onepage/success/)</li><li>URL - HOST 1002 does NOT match RegEx (wholesale\.culturesforhealth\.com)</li></ul> |<ul><li>Custom HTML Tag 21</li><li>Custom HTML Tag 22</li> <li>Custom HTML Tag 25</li><li>Google Ads Conversion Tracking Tag 28</li><li>Universal Analytics Tag 14</li></ul>|
+|Page View 1000|Page View|All Page Views|<ul><li>Custom HTML Tag 21</li><li>Custom HTML Tag 24</li><li>Universal Analytics Tag 1</li></ul>|
+|Page View 1002|Page View|URL - Host 1002(contains culturesforhealth)|Google Ads Remarketing Tag 15|
+|Page View 1003|Page View|URL - Host 1002 (matches RegEx wholesale \.culturesforhealth\.com)|<ul><li>Universal Analytics Tag 1</li><li>Universal Analytics Tag 14</li><li>Universal Analytics Tag 29</li></ul>|
+|Page View 1004|Page View|URL - Host 1002 (matches RegEx wholesale \.culturesforhealth\.com);  URL - URL 1005|Universal Analytics Tag 30|
+|Page View 1005|Page View|URL - URL 1005 (matches RegEx (checkout/cart&#124;firecheckout&#124;contact-us))|Custom HTML Tag 23|
 
 #### Events
-
+* Example
+* Example
+#### Variables
 * Example
 * Example
 
