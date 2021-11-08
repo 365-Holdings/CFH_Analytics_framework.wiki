@@ -58,6 +58,9 @@ Custom HTML Tag 25|Custom Event 1001|- |-
 ##### Data Layer Variables
 |Variable Names |Data Layer Variable Name |References to this variable
 |-|-|-|
+|Data Layer Var - pageType 1003| pageType | <ul><li>Google Analytics Settings 1004</li><li>Google Analytics Settings 1009</li><li>Google Analytics Settings 1010</li><li>Google Analytics Settings 1014</li><li>Universal Analytics Tag 1 </li></ul>
+|Data Layer Var - transactionTotal 1008| transactionTotal | <ul><li>Custom HTML Tag 22</li><li>Google Ads Conversion Tag 28</li></ul>
+Data Layer Var - visitorld 1011 | visitorld |
 ##### Google Analytics Settings Variables
 >* Cookie Domain set to auto
 >* Content Groups Index: 1;
