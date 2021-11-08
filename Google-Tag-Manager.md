@@ -57,7 +57,7 @@ Custom HTML Tag 25|Custom Event 1001|- |-
 
 ##### Data Layer Variables
 |Variable Names |Data Layer Variable Name |References to this variable
-|-|-|
+|-|-|-|
 ##### Google Analytics Settings Variables
 >* Cookie Domain set to auto
 >* Content Groups Index: 1;
