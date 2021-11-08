@@ -30,8 +30,8 @@ Custom HTML Tag 25|Custom Event 1001|- |-
 
 |Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions | Other |
 |-|-|-|-|-|-|-|-|-|-|
-|Universal Analytics Tag 1|Page View 1000|Page View|GA Settings 1004|Field Name: allowLinker;  Value: true|Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE|:heavy_check_mark:|Page View 1003|<ul><li> Auto Link Domains: shop.culturesforhealth.com, culturesforhealth.com, cfh-wp.testandgo.io; <li> Use Hash as delimiter: FALSE; <li> Decorate Forms: TRUE; <li> Use Debug Version: FALSE; <li> Enable Enhanced Link Attribution: FALSE|
-|Universal Analytics 14|Page View 1001|Transaction|GA Settings 1004|N/A|N/A|TRUE|:heavy_check_mark:|Page View 1003||N/A||||
+|Universal Analytics Tag 1|Page View 1000|Page View|GA Settings 1004|Field Name: allowLinker;  Value: true|Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE:heavy_check_mark:|:heavy_check_mark:|Page View 1003|<ul><li> Auto Link Domains: shop.culturesforhealth.com, culturesforhealth.com, cfh-wp.testandgo.io; <li> Use Hash as delimiter: FALSE; <li> Decorate Forms: TRUE:heavy_check_mark:; <li> Use Debug Version: FALSE; <li> Enable Enhanced Link Attribution: FALSE|
+|Universal Analytics 14|Page View 1001|Transaction|GA Settings 1004|N/A|N/A|TRUE:heavy_check_mark:|:heavy_check_mark:|Page View 1003||N/A||||
 |Universal Analytics Tag 29|Page View 1003|Page View|GA Settings 1009|N/A|N/A|FALSE|N/A|N/A|N/A|N/A|N/A|N/A|
 |Universal Analytics Tag 30|Page View 1004|Transaction|GA Settings 1009|N/A|N/A|FALSE|:heavy_check_mark:|N/A|N/A|N/A|N/A|N/A|N/A|
 
@@ -67,7 +67,20 @@ Data Layer Var - visitorld 1011 | visitorld |
 >* Content Group: {{Data Layer Var - pageType 1003}}
 >* Enable Enhanced Ecommerce Features = Use Data Layer
 ##### HTTP Referrer Variables
+|Name| Component Type|
+|-|-|
+|HTTP Referrer - URL 2017| Full URL|
+|HTTP Referrer 1012| Full URL|
 ##### URL Variables
+|Variable Name| Component Type | More Settings(URL SOURCE) | References to this Variable |
+|-|-|-|-|
+|URL - HOST 1002 | Host Name (Strip 'www.'):heavy_check_mark: |{{URL - URL 1001}} | <ul><li>Custom Event 1001</li><li>Page Views 1002</li><li>Page Views 1003</li><li>Page Views 1004</li> </ul>
+|URL - HOST 1015 | Host Name | Page URL / Default | - |
+|URL - PATH 1013 | Path | Page URL / Default | - |
+|URL - PATH 1016 | Path | Page URL / Default | - |
+|URL - URL 1001 | Full URL | Page URL / Default | URL-HOST 1002 |
+|URL - URL 1005 | Full URL | Page URL / Default | <ul><li>Custom Event 1001</li><li>Page Views 1004</li><li>Page Views 1005</li></ul> |
+|URL 1007 | Full URL | Page URL / Default | - |
 
 ***
 
