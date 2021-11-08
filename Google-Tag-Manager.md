@@ -49,9 +49,22 @@ Custom HTML Tag 25|Custom Event 1001|- |-
 #### Events
 * Example
 * Example
+
 #### Variables
-* Example
-* Example
+##### Auto-Event Variables
+|Variable Names |Variable Type
+|-|-|
+
+##### Data Layer Variables
+|Variable Names |Data Layer Variable Name |References to this variable
+|-|-|
+##### Google Analytics Settings Variables
+>* Cookie Domain set to auto
+>* Content Groups Index: 1;
+>* Content Group: {{Data Layer Var - pageType 1003}}
+>* Enable Enhanced Ecommerce Features = Use Data Layer
+##### HTTP Referrer Variables
+##### URL Variables
 
 ***
 
