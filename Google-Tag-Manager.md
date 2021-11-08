@@ -16,7 +16,7 @@ Custom HTML Tag 23|Page View 1005|- |-
 Custom HTML Tag 24|Page View 1000 |-|This tag also fires right before Custom HTML Tag 25 
 Custom HTML Tag 25|Custom Event 1001|- |-
 
-* Google Ads Conversion Tracking Tags
+##### Google Ads Conversion Tracking Tags
 >* Fire once per event
 >* Restricted Data Processing is False (not enabled)
 >* The currency code is USD
@@ -26,7 +26,7 @@ Custom HTML Tag 25|Custom Event 1001|- |-
 |Google Ads Conversion Tracking Tag 28|Custom Event 1001|1011819768|IUyCCIjSmgIQ-Mm84gM|{{Data Layer Var - transactionTotal 1008}}|TRUE|_gcl|
 |Google Ads Remarketing Tag 15|Page View 1002|933633792|3m76COiVvwcQgL6YvQM|N/A|N/A|N/A
 
-* Universal Analytics Tags
+##### Universal Analytics Tags
 
 |Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions | Other |
 |-|-|-|-|-|-|-|-|-|-|
