@@ -62,6 +62,11 @@ Custom HTML Tag 25|Custom Event 1001|- |-
 |Data Layer Var - transactionTotal 1008| transactionTotal | <ul><li>Custom HTML Tag 22</li><li>Google Ads Conversion Tag 28</li></ul>
 Data Layer Var - visitorld 1011 | visitorld |
 ##### Google Analytics Settings Variables
+|Name|Tracking ID| Enable Display Advertising Features| References to this Variable|
+|-|-|-|-|
+|Google Analytics Settings 1009|UA-8429780-7|FALSE|<ul><li>Universal Analytics Tag 29</li><li>Universal Analytics Tag 30</li></ul>
+|Google Analytics Settings 1010|UA-8429780-9|TRUE:heavy_check_mark:|-|
+|Google Analytics Settings 1014|UA-8429780-10|TRUE:heavy_check_mark:|-|
 >* Cookie Domain set to auto
 >* Content Groups Index: 1;
 >* Content Group: {{Data Layer Var - pageType 1003}}
