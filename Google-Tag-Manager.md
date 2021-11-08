@@ -30,10 +30,10 @@ Custom HTML Tag 25|Custom Event 1001|- |-
 
 |Tag Names |Firing Triggers | Track Type |GA Settings |Fields to Set |Content Groups |Enable Display Ad Feature |Enable Overriding Settings |Exceptions | Other |
 |-|-|-|-|-|-|-|-|-|-|
-|Universal Analytics Tag 1|Page View 1000|Page View|GA Settings 1004|Field Name: allowLinker;  Value: true|Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE|[x]|Page View 1003|<ul><li> Auto Link Domains: shop.culturesforhealth.com, culturesforhealth.com, cfh-wp.testandgo.io; <li> Use Hash as delimiter: FALSE; <li> Decorate Forms: TRUE; <li> Use Debug Version: FALSE; <li> Enable Enhanced Link Attribution: FALSE|
-|Universal Analytics 14|Page View 1001|Transaction|GA Settings 1004|N/A|N/A|TRUE|[x]|Page View 1003||N/A||||
+|Universal Analytics Tag 1|Page View 1000|Page View|GA Settings 1004|Field Name: allowLinker;  Value: true|Index: 1; Content Group: Data Layer Var - pageType 1003|TRUE|:heavy_check_mark:|Page View 1003|<ul><li> Auto Link Domains: shop.culturesforhealth.com, culturesforhealth.com, cfh-wp.testandgo.io; <li> Use Hash as delimiter: FALSE; <li> Decorate Forms: TRUE; <li> Use Debug Version: FALSE; <li> Enable Enhanced Link Attribution: FALSE|
+|Universal Analytics 14|Page View 1001|Transaction|GA Settings 1004|N/A|N/A|TRUE|:heavy_check_mark:|Page View 1003||N/A||||
 |Universal Analytics Tag 29|Page View 1003|Page View|GA Settings 1009|N/A|N/A|FALSE|N/A|N/A|N/A|N/A|N/A|N/A|
-|Universal Analytics Tag 30|Page View 1004|Transaction|GA Settings 1009|N/A|N/A|FALSE|[x]|N/A|N/A|N/A|N/A|N/A|N/A|
+|Universal Analytics Tag 30|Page View 1004|Transaction|GA Settings 1009|N/A|N/A|FALSE|:heavy_check_mark:|N/A|N/A|N/A|N/A|N/A|N/A|
 
 #### Triggers
 
