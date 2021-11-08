@@ -11,10 +11,10 @@
 |Tag Names |Firing Triggers |Exceptions |Other
 |--|-|-|-|
 |Custom HTML Tag 21 |Page View 1000 |Custom Event 1001 |-
-|Custom HTML Tag 22 |Custom Event 1001 |N/A |-
-Custom HTML Tag 23|Page View 1005|N/A |-
-Custom HTML Tag 24|Page View 1000 |N/A|This tag also fires right before Custom HTML Tag 25 
-Custom HTML Tag 25|Custom Event 1001|N/A |-
+|Custom HTML Tag 22 |Custom Event 1001 |- |-
+Custom HTML Tag 23|Page View 1005|- |-
+Custom HTML Tag 24|Page View 1000 |-|This tag also fires right before Custom HTML Tag 25 
+Custom HTML Tag 25|Custom Event 1001|- |-
 
 * Google Ads Conversion Tracking Tags
 >* Fire once per event
@@ -36,6 +36,11 @@ Custom HTML Tag 25|Custom Event 1001|N/A |-
 |Universal Analytics Tag 30|Page View 1004|Transaction|GA Settings 1009|N/A|N/A|FALSE|[x]|N/A|N/A|N/A|N/A|N/A|N/A|
 
 #### Triggers
+
+|Trigger Names |Track Type |This Trigger Fires On |References to this Trigger|
+|-|-|-|-|
+|Custom Event 1001 |Custom Event |<ul><li>_event matches RegEx (.*)</li><li>URL - URL 1005 contains (/checkout/onepage/success/)</li><li>URL - HOST 1002 does NOT match RegEx (wholesale\.culturesforhealth\.com)</li></ul> |<ul><li>Custom HTML Tag 21</li><li>Custom HTML Tag 22</li> <li>Custom HTML Tag 25</li><li>Google Ads Conversion Tracking Tag 28</li><li>Universal Analytics Tag 14</li></ul>|
+
 #### Events
 
 * Example
