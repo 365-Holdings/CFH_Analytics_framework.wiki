@@ -141,10 +141,14 @@
 > Any and all updates should be tested in a test environment for at least one business week.
 
 ### eCommerce Events
-* Ex
+* elevar enhanced e-commerce
+> product detail view
+> collection pageview
+> cart pageview
+> add to cart
 
 ### Lead Capture Events
-* Ex
+* 
 
 ### Other Events
 * Ex
