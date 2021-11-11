@@ -20,8 +20,8 @@
 
 ### Lead Capture Events
 * Justuno
-> Targeted overlay
-> Engagement- Incentivized Form
+> * Targeted overlay
+> * Engagement- Incentivized Form
 
 ### Other Events
 * Scroll Report
