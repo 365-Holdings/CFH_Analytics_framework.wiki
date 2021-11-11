@@ -101,7 +101,7 @@
 > * Engagement- Incentivized Form
 
 ### Other Events
-* Scroll Report
+* Scroll Report(10 percent, 25 percent, 50 percent, 75 percent, 90 percent)
 > * These events were created manually in GTM inside of the Scroll Report event category
 
 ### Goals
@@ -148,13 +148,17 @@
 > * add to cart
 
 ### Lead Capture Events
-* 
+* justuno
+> * Targeted Overlay
+> * Engagement - Incentivized Form
 
 ### Other Events
-* Ex
+* Scroll Depth (10 percent, 25 perfect, 50 percent, 75 percent, 90 percent)
 
 ### Goals
-* Ex
+* Behavior > 2 minutes
+* Behavior > 5 pageviews
+* Behavior 50% Scroll Depth
 
 ### Channel Mapping
 |Channel Grouping |Rules |
@@ -171,11 +175,11 @@
 |direct/none |System Defined Channel matches Direct |
 
 ### View Settings
-* Ex
+* Inside of the view settings is where you can find time zone settings and URL query parameter adjustments. 
 
 ***
 
 Primary Knowledge Sources:
-1. Ex
-2. Ex
-3. Ex 
+1. Chris@365-holdings.com
+2. Kelcey@365-holdings.com
+3. Derek@365-holdings.com 
