@@ -40,7 +40,23 @@
 * Sourdough
 
 ### Goals
-* Ex
+* Add to Cart
+* Behavior > 2 minutes
+* Behavior > 5 pageviews
+* Behavior > 50% Scroll Depth
+* Cart
+* Complete Checkout
+* JustUno Email Capture
+* JustUno Engagement - Incentivized Form
+* JustUno Engagement - Unlocked or CTA Click
+* JustUno Tab Click
+* JustUno Targeted Overlay
+* Lead Capture Shown
+* Lead Capture Submitted
+* Shopify Checkout Flow
+* Start Checkout
+* View Product
+* WS Application Visit - Set 10/30/19
 
 ### Channel Mapping
 |Channel Grouping |Rules |
@@ -57,7 +73,7 @@
 |direct/none |System Defined Channel matches Direct |
 
 ### View Settings
-* Ex
+> Inside of the view settings is where you can find time zone settings and URL query parameter adjustments. 
 
 ## CFH Shop
 
@@ -89,7 +105,13 @@
 > * These events were created manually in GTM inside of the Scroll Report event category
 
 ### Goals
-* Ex
+* Add to Cart
+* Behavior > 2 minutes
+* Behavior > 5 pageviews
+* Behavior > 50% Scroll Depth
+* Lead Capture Shown
+* Lead Capture Submitted
+* View Product
 
 ### Channel Mapping
 |Channel Grouping |Rules |
@@ -106,7 +128,7 @@
 |direct/none |System Defined Channel matches Direct |
 
 ### View Settings
-* Ex
+* Inside of the view settings is where you can find time zone settings and URL query parameter adjustments. 
 
 ## CFH Blog
 
