@@ -9,13 +9,25 @@
 > Any and all updates should be tested in a test environment for at least one business week.
 
 ### eCommerce Events
-* Ex
+* Elevar Enhanced e-commerce
+> Product detail view
+> collection pageview
+> product click from collection page
+> cart pageview
+> add to cart
+> remove from cart
+> search results pageview
 
 ### Lead Capture Events
-* Ex
+* Justuno
+> Targeted overlay
+> * This event is lives inside the Justuno Event category, and is automatically created via app
+> Engagement- Incentivized Form
+> * This event is lives inside the Justuno Event category, and is automatically created via app
 
 ### Other Events
-* Ex
+* Scroll Report
+> These events were created manually in GTM inside of the Scroll Report event category
 
 ### Goals
 * Ex
@@ -48,14 +60,25 @@
 > Any and all updates should be tested in a test environment for at least one business week.
 
 ### eCommerce Events
-* Ex
+* Elevar Enhanced e-commerce
+> Product detail view
+> collection pageview
+> product click from collection page
+> cart pageview
+> add to cart
+> remove from cart
+> search results pageview
 
 ### Lead Capture Events
-* Ex
+* Justuno
+> Targeted overlay
+> * This event is lives inside the Justuno Event category, and is automatically created via app
+> Engagement- Incentivized Form
+> * This event is lives inside the Justuno Event category, and is automatically created via app
 
 ### Other Events
-* Ex
-
+* Scroll Report
+> These events were created manually in GTM inside of the Scroll Report event category
 ### Goals
 * Ex
 
