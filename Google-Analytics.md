@@ -21,9 +21,7 @@
 ### Lead Capture Events
 * Justuno
 > Targeted overlay
-> * This event is lives inside the Justuno Event category, and is automatically created via app
 > Engagement- Incentivized Form
-> * This event is lives inside the Justuno Event category, and is automatically created via app
 
 ### Other Events
 * Scroll Report
@@ -72,9 +70,7 @@
 ### Lead Capture Events
 * Justuno
 > Targeted overlay
-> * This event is lives inside the Justuno Event category, and is automatically created via app
 > Engagement- Incentivized Form
-> * This event is lives inside the Justuno Event category, and is automatically created via app
 
 ### Other Events
 * Scroll Report
