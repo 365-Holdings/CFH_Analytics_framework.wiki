@@ -9,25 +9,25 @@
 > Any and all updates should be tested in a test environment for at least one business week.
 
 ### eCommerce Events
-* Elevar enhanced e-commerce
-> product detail view
-> collection pageview
-> product click from collection page
-> add to cart
-> cart pageview
-> remove from cart
-> checkout step- dl_begin_checkout
-> purchase
-> checkout step- dl_add_shipping_info
-> checkout step- dl_add_payment_info
+#### Elevar enhanced e-commerce
+* product detail view
+* collection pageview
+* product click from collection page
+* add to cart
+* cart pageview
+* remove from cart
+* checkout step- dl_begin_checkout
+* purchase
+* checkout step- dl_add_shipping_info
+* checkout step- dl_add_payment_info
 
 ### Lead Capture Events
-* Justuno
-> Targeted overlay
-> Engagement- Incentivized Form
-> Tab Click
-> Engagement - Unlocked or CTA Click
-> Engagement - Unlocked or CTA View
+#### Justuno
+* Targeted overlay
+* Engagement- Incentivized Form
+* Tab Click
+* Engagement - Unlocked or CTA Click
+* Engagement - Unlocked or CTA View
 
 ### Other Events
 * Scroll Report (10 percent, 25 percent, 50 percent, 75 percent, 90 percent)
@@ -87,13 +87,13 @@
 
 ### eCommerce Events
 * Elevar Enhanced e-commerce
-> Product detail view
-> collection pageview
-> product click from collection page
-> cart pageview
-> add to cart
-> remove from cart
-> search results pageview
+> * Product detail view
+> * collection pageview
+> * product click from collection page
+> * cart pageview
+> * add to cart
+> * remove from cart
+> * search results pageview
 
 ### Lead Capture Events
 * Justuno
@@ -142,10 +142,10 @@
 
 ### eCommerce Events
 * elevar enhanced e-commerce
-> product detail view
-> collection pageview
-> cart pageview
-> add to cart
+> * product detail view
+> * collection pageview
+> * cart pageview
+> * add to cart
 
 ### Lead Capture Events
 * 
