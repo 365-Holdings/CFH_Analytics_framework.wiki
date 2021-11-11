@@ -25,7 +25,7 @@
 
 ### Other Events
 * Scroll Report
-> These events were created manually in GTM inside of the Scroll Report event category
+> * These events were created manually in GTM inside of the Scroll Report event category
 
 ### Goals
 * Ex
@@ -69,12 +69,13 @@
 
 ### Lead Capture Events
 * Justuno
-> Targeted overlay
-> Engagement- Incentivized Form
+> * Targeted overlay
+> * Engagement- Incentivized Form
 
 ### Other Events
 * Scroll Report
-> These events were created manually in GTM inside of the Scroll Report event category
+> * These events were created manually in GTM inside of the Scroll Report event category
+
 ### Goals
 * Ex
 
