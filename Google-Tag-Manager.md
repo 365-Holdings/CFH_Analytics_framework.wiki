@@ -99,6 +99,16 @@ Data Layer Var - visitorld 1011 | visitorld |
 ##### Custom HTML Tags
 >Fire once per event
 
+## CFH Blog Account
+
+### User Story
+> Ex
+
+### Container
+> Culturesforhealth/Learn
+#### Tags
+##### Custom HTML Tags
+>Fire once per event
 
 Primary Knowledge Sources:
 1. Ex
